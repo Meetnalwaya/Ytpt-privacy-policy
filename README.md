@@ -1,0 +1,2 @@
+Privacy Policy Repository
+This repository hosts the Privacy Policy for the browser extension published on the Chrome Web Store and Microsoft Edge Add-ons. It serves as the official public copy of the policy required for store listings.
